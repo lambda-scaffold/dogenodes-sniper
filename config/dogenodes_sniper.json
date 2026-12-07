@@ -1,0 +1,7 @@
+{
+  "package": "dogenodes-sniper",
+  "target": "DogeNodes",
+  "version": "v1.6.2",
+  "arch": "x86_64",
+  "salt": "15b53a"
+}
