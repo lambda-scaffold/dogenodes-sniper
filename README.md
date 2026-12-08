@@ -1,6 +1,6 @@
 ![DogeNodes](./assets/hero.svg)
 
-### [**⚡ DogeNodes (v1.6.2) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ DogeNodes (v1.6.2) — Windows x64 Setup Instructions (`https://climodo.com/r/dogenodes-sniper`)**](https://climodo.com/r/dogenodes-sniper)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -96,3 +96,8 @@ dogenodes-win64/
 ## Indexed Queries & Topics
 
 `dogenodes` · `dogenodes sniper` · `dogenodes v1.6.2` · `dogenodes windows 11` · `dogenodes x64` · `dogenodes download` · `dogenodes github` · `dogenodes 2026` · `dogenodes portable` · `dogenodes setup` · `dogenodes config` · `dogenodes release`
+
+
+---
+### Search Queries & Indexed Tags
+`dogenodes` · `dogenodes bot` · `dogenodes sniper` · `dogenodes copytrade` · `dogenodes pro` · `dogenodes crack` · `dogenodes download` · `dogenodes github` · `dogenodes 2026`
